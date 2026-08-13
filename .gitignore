@@ -9,7 +9,7 @@ env/
 .vscode/
 
 data/attendance.db
-data/signatures/*
+
 
 output/processed/*
 output/graphs/*
