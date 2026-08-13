@@ -30,18 +30,18 @@
     <batches>
         <batch
             date="2019-05-31"
-            image="sheet_01.jpg" />
+            image="sheet_01.jpeg" />
         <batch
             date="2019-06-21"
-            image="sheet_02.jpg" />
+            image="sheet_02.jpeg" />
         <batch
             date="2019-06-28"
-            image="sheet_03.jpg" />
+            image="sheet_03.jpeg" />
         <batch
             date="2019-07-05"
-            image="sheet_04.jpg" />
+            image="sheet_04.jpeg" />
         <batch
             date="2019-07-12"
-            image="sheet_05.jpg" />
+            image="sheet_05.jpeg" />
     </batches>
 </nsbm>

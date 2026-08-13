@@ -50,7 +50,7 @@ class TestDatabase(unittest.TestCase):
         insert_attendance(
             self.database_path,
             "2019-05-31",
-            "sheet_01.jpg",
+            "sheet_01.jpeg",
             records
         )
 
