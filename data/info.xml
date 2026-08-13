@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nsbm>
+    <students>
+        <student>
+            <index>10000409</index>
+            <name>M S Dilshanika Perera</name>
+        </student>
+        <student>
+            <index>10009301</index>
+            <name>C W M A Shehan Abeyrathne</name>
+        </student>
+        <student>
+            <index>10009302</index>
+            <name>B A K M Chithrananda</name>
+        </student>
+        <student>
+            <index>10009303</index>
+            <name>W Shashini Minosha De Silva</name>
+        </student>
+        <student>
+            <index>10009304</index>
+            <name>K L Udara Maduranga Liyanage</name>
+        </student>
+        <student>
+            <index>10009306</index>
+            <name>Hansa Anuradha Wickramanayake</name>
+        </student>
+    </students>
+
+    <batches>
+        <batch
+            date="2019-05-31"
+            image="sheet_01.jpg" />
+        <batch
+            date="2019-06-21"
+            image="sheet_02.jpg" />
+        <batch
+            date="2019-06-28"
+            image="sheet_03.jpg" />
+        <batch
+            date="2019-07-05"
+            image="sheet_04.jpg" />
+        <batch
+            date="2019-07-12"
+            image="sheet_05.jpg" />
+    </batches>
+</nsbm>
